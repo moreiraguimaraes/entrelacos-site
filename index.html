@@ -28,7 +28,7 @@
 <header class="topo"><div class="caixa">
   <a href="#topo" class="logo"><img src="img/horizontal.svg" width="580" height="129" alt="Entrelaços Matrimonial"></a>
   <nav class="menu" aria-label="Principal"><a href="#servicos">Serviços</a><a href="#metodo">Como funciona</a><a href="#casamentos">Casamentos</a><a href="#quem-somos">Quem somos</a><a href="#duvidas">Dúvidas</a></nav>
-  <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os%20e%20quero%20consultar%20uma%20data%20para%20o%20meu%20casamento.">Consultar <span>minha</span> data</a>
+  <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os%20e%20quero%20consultar%20uma%20data%20para%20o%20meu%20casamento." data-consulta>Consultar <span>minha</span> data</a>
   <details class="gaveta"><summary aria-label="Menu"><i></i><i></i></summary><nav aria-label="Menu do celular"><a href="#servicos">Serviços</a><a href="#metodo">Como funciona</a><a href="#casamentos">Casamentos</a><a href="#quem-somos">Quem somos</a><a href="#duvidas">Dúvidas</a></nav></details>
 </div></header>
 
@@ -39,9 +39,9 @@
     <p>Assessoria em Porto Velho para planejar cada etapa com vocês e conduzir tudo no grande dia.</p>
     <form class="data" id="form-data" action="https://wa.me/5569992668271">
       <label for="dia">Qual é a data do casamento?</label>
-      <div><svg aria-hidden="true"><use href="#i-data"/></svg><input type="date" id="dia" name="text" required><button aria-label="Consultar data no WhatsApp"><svg aria-hidden="true"><use href="#i-seta"/></svg></button></div>
+      <div><svg aria-hidden="true"><use href="#i-data"/></svg><input type="date" id="dia" name="text"><button aria-label="Consultar esta data"><svg aria-hidden="true"><use href="#i-seta"/></svg></button></div>
     </form>
-    <a class="sem-data" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os.%20Ainda%20n%C3%A3o%20definimos%20a%20data%20do%20casamento%20e%20queremos%20entender%20como%20funciona%20a%20assessoria.">Ainda não temos data</a>
+    <a class="sem-data" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os.%20Ainda%20n%C3%A3o%20definimos%20a%20data%20do%20casamento%20e%20queremos%20entender%20como%20funciona%20a%20assessoria." data-consulta="sem-data">Ainda não temos data</a>
   </div>
   <div class="casal"><img class="traco" src="img/monograma.svg" alt=""><img class="gente" src="img/capa-casal.webp" width="971" height="1400" alt="Casal abraçado, prestes a se beijar" fetchpriority="high"><i class="bolinhas" aria-hidden="true"></i></div>
   <ul class="atalhos">
@@ -69,10 +69,10 @@
   <div class="planos">
     <article id="completa" class="completa"><h3>Assessoria Completa</h3><p class="fase">Da concepção ao grande dia</p><p>Para quem está começando e quer acompanhamento em todas as etapas.</p>
       <ul><li>Planejamento completo, com cronograma das etapas</li><li>Levantamento de orçamento</li><li>Escolha de fornecedores e análise dos contratos</li><li>Identidade visual do casamento</li><li>Cálculo de bebidas e doces</li><li>Visitas técnicas, RSVP e ensaio</li><li>Assistente exclusiva da noiva no dia</li><li>Coordenação no dia, da montagem à desmontagem</li></ul>
-      <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Assessoria%20Completa%20para%20o%20meu%20casamento.">Quero a Completa</a></article>
+      <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Assessoria%20Completa%20para%20o%20meu%20casamento." data-consulta="Assessoria Completa">Quero a Completa</a></article>
     <article id="parcial"><h3>Assessoria Parcial</h3><p class="fase">Apoio onde vocês precisam</p><p>Para quem quer cuidar de parte da organização e ter apoio em áreas específicas.</p>
       <ul><li>Acompanhamento do planejamento</li><li>Auxílio na escolha de fornecedores</li><li>Cálculo de bebidas e doces</li><li>Visita técnica e RSVP</li><li>Ensaio do cortejo</li><li>Retirada do vestido, do buquê e do traje</li><li>Empréstimo de cestinha da florista, porta-aliança, bolo fake e velas</li><li>Montagem e coordenação no dia</li></ul>
-      <a class="botao contorno" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Assessoria%20Parcial%20para%20o%20meu%20casamento.">Quero a Parcial</a></article>
+      <a class="botao contorno" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Assessoria%20Parcial%20para%20o%20meu%20casamento." data-consulta="Assessoria Parcial">Quero a Parcial</a></article>
   </div>
 </div></section>
 
@@ -138,10 +138,23 @@
 
 <footer class="fim" id="contato"><div class="caixa duas">
   <div><h2>Já tem a data? Vamos conversar.</h2><p>Conte quando será o casamento e em que ponto vocês estão. Se a data ainda não existe, a conversa pode começar mesmo assim.</p>
-  <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os%20e%20quero%20conversar%20sobre%20a%20assessoria%20do%20meu%20casamento.">Conversar no WhatsApp</a>
+  <a class="botao" href="https://wa.me/5569992668271?text=Oi%21%20Vim%20pelo%20site%20da%20Entrela%C3%A7os%20e%20quero%20conversar%20sobre%20a%20assessoria%20do%20meu%20casamento." data-consulta>Conversar no WhatsApp</a>
   <address><a href="https://www.instagram.com/entrelacos.matrimonial/">Instagram @entrelacos.matrimonial</a><a href="mailto:entrelaco.matrimonial@gmail.com">entrelaco.matrimonial@gmail.com</a><a href="tel:+5569992668271">(69) 99266-8271</a><span>Av. Carlos Gomes, 513, sala 102, Caiari, Porto Velho/RO</span></address></div>
   <img src="img/casamento-03.webp" width="600" height="580" loading="lazy" alt="">
 </div><p class="caixa assina"><img src="img/monograma-creme.svg" width="96" height="37" alt="">Entrelaços Matrimonial. Assessoria e cerimonial de casamentos em Porto Velho.</p></footer>
 <a class="flutua" id="flutua" href="https://wa.me/5569992668271?text=Oi%21%20Estou%20no%20site%20da%20Entrela%C3%A7os%20e%20tenho%20uma%20d%C3%BAvida." aria-label="Tirar dúvida no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<dialog id="consulta" aria-labelledby="consulta-titulo">
+  <form method="dialog"><button class="fechar" aria-label="Fechar">×</button></form>
+  <h2 id="consulta-titulo">Consultar nossa data</h2>
+  <p>Quatro perguntas rápidas. O que vocês ainda não sabem, a gente define na conversa.</p>
+  <form id="form-consulta">
+    <label>Nome de vocês<input name="nome" autocomplete="name" maxlength="80"></label>
+    <div><label for="c-data">Data do casamento</label><input type="date" id="c-data" name="data"><label class="opcao"><input type="checkbox" name="semData">Não sei ainda</label></div>
+    <fieldset><legend>Já têm o local?</legend><div class="opcoes"><label class="opcao"><input type="radio" name="local" value="sim">Sim</label><label class="opcao"><input type="radio" name="local" value="ainda não temos">Não</label><label class="opcao"><input type="radio" name="local" value="não sabemos ainda" checked>Não sei ainda</label></div><label id="qual" hidden>Qual?<input name="nomeLocal" maxlength="120"></label></fieldset>
+    <label>Quantos convidados?<select name="convidados"><option value="não sabemos ainda">Não sei ainda</option><option>até 50</option><option>de 51 a 100</option><option>de 101 a 150</option><option>de 151 a 200</option><option>mais de 200</option></select></label>
+    <button class="botao">Enviar pelo WhatsApp</button>
+    <small>O WhatsApp abre com as respostas escritas, e vocês conferem antes de enviar.</small>
+  </form>
+</dialog>
 <script src="site.js"></script>
 </body></html>
